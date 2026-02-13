@@ -14,7 +14,7 @@
     "react-dnd-multi-backend": "5.0.0-rc01",
     "react-dnd-touch-backend": "^9.4.0",
     "react-dom": "^16.11.0",
-    "react-scripts": "3.2.0",
+    "react-scripts": "5.0.1",
     "styled-components": "^4.4.0",
     "typescript": "3.6.4"
   },
